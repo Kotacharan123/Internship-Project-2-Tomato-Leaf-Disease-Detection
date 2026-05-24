@@ -1,0 +1,58 @@
+# 🌿 Week 2 Day 1 - CNN Model Building
+
+## 📌 Project Title
+Tomato Leaf Disease Detection using Deep Learning
+
+---
+
+## 🎯 Objective
+The objective of Week 2 Day 1 is to build a Convolutional Neural Network (CNN) model for tomato leaf disease classification.
+
+---
+
+## ✅ Tasks Completed
+
+- Loaded preprocessed dataset
+- Encoded class labels
+- Converted labels into categorical format
+- Built CNN architecture
+- Added convolution layers
+- Added max pooling layers
+- Added flatten layer
+- Added dense and dropout layers
+- Displayed model summary
+
+---
+
+## 🛠 Technologies Used
+
+- Python
+- TensorFlow
+- Keras
+- NumPy
+- Scikit-learn
+
+---
+
+## 🧠 CNN Architecture
+
+- Conv2D Layer
+- MaxPooling2D Layer
+- Flatten Layer
+- Dense Layer
+- Dropout Layer
+- Softmax Output Layer
+
+---
+
+## 📊 Output
+
+- Successfully built CNN model
+- Generated model summary
+- Prepared model for training
+
+---
+
+## 👨‍💻 Author
+
+**Charan Kumar Reddy**
