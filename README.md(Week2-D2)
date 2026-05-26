@@ -1,0 +1,57 @@
+# 🌿 Week 2 Day 2 - CNN Model Training
+
+## 📌 Project Title
+Tomato Leaf Disease Detection using Deep Learning
+
+---
+
+## 🎯 Objective
+The objective of Week 2 Day 2 is to compile and train the CNN model for tomato leaf disease classification.
+
+---
+
+## ✅ Tasks Completed
+
+- Compiled CNN model
+- Used Adam optimizer
+- Applied categorical crossentropy loss
+- Trained CNN model using training dataset
+- Validated model using validation dataset
+- Generated training accuracy graph
+- Generated validation accuracy graph
+- Generated training loss graph
+- Generated validation loss graph
+- Saved trained CNN model
+
+---
+
+## 🛠 Technologies Used
+
+- Python
+- TensorFlow
+- Keras
+- NumPy
+- Matplotlib
+
+---
+
+## 🧠 Model Training Details
+
+- Optimizer: Adam
+- Loss Function: Categorical Crossentropy
+- Epochs: 10
+- Batch Size: 32
+
+---
+
+## 📊 Output
+
+- CNN model trained successfully
+- Accuracy and loss graphs generated
+- Model saved as `.h5` file
+
+---
+
+## 👨‍💻 Author
+
+**Charan Kumar Reddy**
