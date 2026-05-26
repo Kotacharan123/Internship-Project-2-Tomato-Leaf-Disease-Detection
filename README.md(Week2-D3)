@@ -1,0 +1,57 @@
+# 🌿 Week 2 Day 3 - CNN Model Evaluation
+
+## 📌 Project Title
+Tomato Leaf Disease Detection using Deep Learning
+
+---
+
+## 🎯 Objective
+The objective of Week 2 Day 3 is to evaluate the trained CNN model and generate prediction results.
+
+---
+
+## ✅ Tasks Completed
+
+- Loaded trained CNN model
+- Loaded testing dataset
+- Encoded test labels
+- Evaluated CNN model performance
+- Calculated test accuracy
+- Calculated test loss
+- Generated predictions on test images
+- Displayed predicted classes
+- Visualized prediction results
+
+---
+
+## 🛠 Technologies Used
+
+- Python
+- TensorFlow
+- Keras
+- NumPy
+- Matplotlib
+
+---
+
+## 🧠 Evaluation Details
+
+- Loaded saved `.h5` model
+- Tested model using unseen dataset
+- Predicted tomato leaf disease classes
+- Displayed sample prediction outputs
+
+---
+
+## 📊 Output
+
+- Test Accuracy Generated
+- Test Loss Generated
+- Prediction Results Displayed
+- Model Evaluation Completed Successfully
+
+---
+
+## 👨‍💻 Author
+
+**Charan Kumar Reddy**
