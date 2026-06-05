@@ -1,0 +1,46 @@
+🌿 Crop Leaf Disease Detection using Deep Learning
+📅 Week 3: Transfer Learning and Hyperparameter Optimization
+🚀 Overview
+
+Week 3 focuses on improving the performance of the Crop Leaf Disease Detection system by implementing Transfer Learning and optimizing model hyperparameters. A pre-trained MobileNetV2 model was utilized to extract meaningful features from crop leaf images, enabling faster training and better classification accuracy.
+
+📌 Work Completed
+Loaded the preprocessed training and validation datasets generated in Week 1.
+Encoded class labels and converted them into categorical format.
+Imported the pre-trained MobileNetV2 model with ImageNet weights.
+Froze the base layers to preserve previously learned features.
+Added custom Dense and Dropout layers for disease classification.
+Compiled the model using the Adam optimizer and categorical cross-entropy loss function.
+Trained the model using optimized hyperparameters.
+Monitored training and validation accuracy.
+Saved the trained model for further testing and evaluation.
+⚙️ Hyperparameters Used
+Optimizer: Adam
+Learning Rate: 0.0001
+Batch Size: 32
+Epochs: 10
+Activation Function: ReLU
+Output Activation: Softmax
+Loss Function: Categorical Crossentropy
+Evaluation Metric: Accuracy
+
+🏗 Model Architecture
+MobileNetV2 (Pre-trained Base Model)
+Global Average Pooling Layer
+Dense Layer (256 Neurons)
+Dropout Layer (0.5)
+Dense Layer (128 Neurons)
+Dropout Layer (0.3)
+Output Layer with Softmax Activation
+
+🛠 Technologies and Libraries Used
+Python
+TensorFlow
+Keras
+NumPy
+Scikit-Learn
+MobileNetV2
+
+🎯 Outcome
+
+Successfully implemented Transfer Learning and Hyperparameter Optimization to enhance the Crop Leaf Disease Detection system. The trained model achieved improved feature extraction capabilities and was saved for comprehensive evaluation in Week 4.
