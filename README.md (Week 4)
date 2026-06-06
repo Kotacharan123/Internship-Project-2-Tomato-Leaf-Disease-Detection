@@ -1,0 +1,51 @@
+🌿 Crop Leaf Disease Detection using Deep Learning
+📅 Week 4: Model Evaluation and Performance Analysis
+
+----------
+
+🚀 Overview
+Week 4 focuses on evaluating the performance of the trained deep learning model. Various evaluation techniques were applied to measure the effectiveness of the model and analyze its prediction capabilities on unseen test data.
+
+----------
+
+📌 Work Completed
+Loaded the saved transfer learning model.
+Loaded the test dataset for evaluation.
+Encoded test labels into numerical format.
+Evaluated the model on the test dataset.
+Calculated test loss and accuracy.
+Generated predictions for test images.
+Created a confusion matrix to visualize classification results.
+Generated a classification report containing precision, recall, and F1-score.
+Analyzed the overall performance of the model.
+
+----------
+
+📊 Evaluation Metrics
+Test Accuracy
+Test Loss
+Precision
+Recall
+F1-Score
+Confusion Matrix
+
+----------
+
+🛠 Technologies and Libraries Used
+Python
+TensorFlow
+Keras
+NumPy
+Scikit-Learn
+Matplotlib
+Seaborn
+
+-----------
+
+📈 Performance Analysis
+The trained model was tested on unseen crop leaf images to evaluate its classification capability. The confusion matrix and classification report provided insights into the strengths and weaknesses of the model, helping assess its overall reliability and effectiveness.
+
+------------
+
+🎯 Outcome
+Successfully evaluated the Crop Leaf Disease Detection model using multiple performance metrics. The results demonstrated the effectiveness of the deep learning model in accurately identifying crop diseases and provided a foundation for future deployment and real-world applications.
